@@ -163,7 +163,7 @@
     var svc = B.serviceById(b.serviceId);
     var html = '<div class="card"><div class="done">';
     html += '<div class="mark">✓</div>';
-    html += "<h2>" + B.t("doneTitle") + escapeText(b.name.split(" ")[0]) + "</h2>";
+    html += "<h2>" + B.t("doneTitle") + "</h2>";
     html += "<p>" + B.t("doneSub") + "</p>";
     html += '<div class="code">' + b.code + "</div>";
     html += "</div>";
