@@ -4,7 +4,7 @@
 
    1) SHOP      اسم المحل، الوصف، العنوان، التليفون، المواعيد
                 shop name, tagline, address, phone, opening hours
-   2) BARBERS   الدلاقة: الاسم، اللقب، أيام الشغل (0 = الأحد … 5 = الجمعة)
+   2) BARBERS   الحلاقة: الاسم، اللقب، أيام الشغل (0 = الأحد … 5 = الجمعة)
                 barbers: name, title, working days (0 = Sunday … 5 = Friday)
    3) SERVICES  الخدمات: الاسم، الوصف، السعر، المدة بالدقايق
                 services: name, description, price, duration in minutes
