@@ -1,5 +1,18 @@
-/* BARBERLY — demo data. Edit this file to change the shop, the barbers,
-   the services and the seeded reviews. No build step: save and reload. */
+/* =========================================================================
+   BARBERLY — كل البيانات اللي بتتعدل في مكان واحد
+   All the data you may want to change lives in this one file.
+
+   1) SHOP      اسم المحل، الوصف، العنوان، التليفون، المواعيد
+                shop name, tagline, address, phone, opening hours
+   2) BARBERS   الدلاقة: الاسم، اللقب، أيام الشغل (0 = الأحد … 5 = الجمعة)
+                barbers: name, title, working days (0 = Sunday … 5 = Friday)
+   3) SERVICES  الخدمات: الاسم، الوصف، السعر، المدة بالدقايق
+                services: name, description, price, duration in minutes
+   4) REVIEWS   التقييمات التجريبية اللي بتظهر قبل تقييمات العملاء
+                seeded reviews shown before customers' own reviews
+
+   عدّل هنا واحفظ — مفيش build ولا npm. Edit here, save, reload. No build step.
+   ========================================================================= */
 
 var SHOP = {
   name: "BARBERLY",
