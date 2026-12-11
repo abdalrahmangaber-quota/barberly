@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BARBERLY — احجز حلاقتك</title>
+<meta name="description" content="BARBERLY — حجز حلاقة أونلاين: اختار الدلاق والخدمة والميعاد، واعرف حجوزاتك وألغيها من الموبايل.">
+<meta name="theme-color" content="#100f0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23100f0d'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' fill='%23e8b35a' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/home" data-action="nav" data-route="home">
+    <span class="brand-mark">B</span>
+    <span class="brand-name">BARBERLY</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#/home" data-action="nav" data-route="home" data-nav="home"></a>
+    <a href="#/bookings" data-action="nav" data-route="bookings" data-nav="bookings"></a>
+    <a href="#/barber" data-action="nav" data-route="barber" data-nav="barber"></a>
+  </nav>
+  <button class="lang-btn" type="button" data-action="lang" id="langBtn">EN</button>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<footer class="foot">
+  <div class="foot-brand">BARBERLY</div>
+  <p id="footNote"></p>
+  <p class="foot-sig">Developed by 0xΛBDØ_</p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="home.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
